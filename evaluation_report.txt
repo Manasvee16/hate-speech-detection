@@ -1,0 +1,32 @@
+================================================================================
+HATE SPEECH DETECTION - MODEL EVALUATION REPORT
+================================================================================
+
+Report generated: 2026-05-09 05:34:16
+Dataset size: 23640 training, 5910 test
+
+BASELINE MODEL (TF-IDF + Logistic Regression)
+--------------------------------------------------------------------------------
+Accuracy:  0.6924
+Precision: 0.6654
+Recall:    0.6794
+F1 Score:  0.6723
+ROC-AUC:   0.7613
+
+TRANSFORMER MODEL (XLM-RoBERTa)
+--------------------------------------------------------------------------------
+Accuracy:  0.6394
+Precision: 0.5933
+Recall:    0.7111
+F1 Score:  0.6469
+
+CLASSIFICATION REPORT (Transformer)
+--------------------------------------------------------------------------------
+              precision    recall  f1-score   support
+
+Non-Hate (0)       0.70      0.58      0.63      3165
+    Hate (1)       0.59      0.71      0.65      2745
+
+    accuracy                           0.64      5910
+   macro avg       0.65      0.64      0.64      5910
+weighted avg       0.65      0.64      0.64      5910
